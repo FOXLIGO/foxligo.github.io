@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://slayergaming47786-cyber.github.io/sitemap.xml
+Sitemap: https://foxligo.github.io/sitemap.xml
