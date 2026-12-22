@@ -2,7 +2,7 @@
   "use strict";
 
   const OWNER = "FOXLIGO";
-  const CACHE_KEY = "foxligo_gh_cache_v1";
+  const CACHE_KEY = "foxligo_gh_cache_v2";
   const CACHE_TTL_MS = 15 * 60 * 1000;
 
   const PROJECTS = {
@@ -27,65 +27,6 @@
       ],
       stack: ["ArrowOS 8.1", "Linux 3.10.108", "SukiSU-Nova", "OverlayFS", "Python", "AnyKernel3", "Cromite 138"]
     },
-    android_kernel_xiaomi_msm8956: {
-      title: "Kenzo-OS Kernel (msm8956)",
-      kicker: "Linux 3.10.108 · GPLv2 Kernel Source",
-      tag: "v2.1 / v1.1",
-      size: "Source Tree",
-      released: "2026-12-20",
-      language: "C",
-      repoUrl: "https://github.com/FOXLIGO/android_kernel_xiaomi_msm8956",
-      releaseUrl: "https://github.com/FOXLIGO/kenzo-os-arrowos-8.1/releases",
-      releaseLabel: "Kernel AK3 Releases",
-      summary:
-        "Full GPLv2 Linux 3.10.108 kernel source tree for Xiaomi Redmi Note 3 (kenzo / kate, Android 8.1 Oreo). Powers both the Clean v1.1 (Magisk-safe) and SukiSU-Nova + Linux v4.0 OverlayFS v2.0/v2.1 builds.",
-      features: [
-        "Clean v1.1 baseline: -O2 optimization + crypto -O3, TCP Westwood+, MSG_FASTOPEN, LZ4, and WireGuard 1.0.20220627.",
-        "SukiSU-Nova v3.0.0 integration paired with backported Linux v4.0 OverlayFS v2.0 for systemless modules.",
-        "FQ_CODEL active queue management + native Android 8.1 SELinux v2.1 rules fix.",
-        "Power-button-only sleep guard on Goodix gf318m fingerprint and full touchscreen rail power-off on suspend."
-      ],
-      stack: ["C", "Linux 3.10.108", "MSM8956", "SukiSU-Nova", "OverlayFS", "FQ_CODEL", "GPLv2"]
-    },
-    "foxy-file": {
-      title: "Foxy File",
-      kicker: "Rust · Windows & Android File Manager",
-      tag: "windows-latest",
-      size: "93.71 MB",
-      released: "2026-12-21",
-      language: "Rust",
-      repoUrl: "https://github.com/FOXLIGO/foxy-file",
-      releaseUrl: "https://github.com/FOXLIGO/foxy-file/releases/latest",
-      releaseLabel: "Latest Release",
-      summary:
-        "A 100% offline, privacy-first, debloated file manager for Windows and Android with built-in Local WiFi (LAN) file sharing. Strips all telemetry, external update checks, online add-ons, and non-English bloat.",
-      features: [
-        "100% Offline: disables all external update checks, store checks, weather/calendar fetches, and external HTTP requests.",
-        "1-click PC + Android WiFi LAN sharing on the same network.",
-        "Protected by a fresh 6-digit PIN, brute-force lockout, explicit Approve/Reject prompt, and path-traversal protection.",
-        "English-only debloated build based on gelenmedya/rustyfiles under the MIT License."
-      ],
-      stack: ["Rust", "Windows x64", "Android", "WiFi LAN Share", "6-Digit PIN", "MIT"]
-    },
-    "rusty-file": {
-      title: "Rusty File",
-      kicker: "Rust · Offline-First File Manager",
-      tag: "android-latest",
-      size: "1.05 MB",
-      released: "2026-12-21",
-      language: "Rust",
-      repoUrl: "https://github.com/FOXLIGO/rusty-file",
-      releaseUrl: "https://github.com/FOXLIGO/rusty-file/releases/latest",
-      releaseLabel: "Download APK",
-      summary:
-        "Custom offline-first and LAN-safe file manager build based on rustyfiles — combining tabs, dual panes, fast archive browsing, and a lightweight 1.05 MB Android APK release.",
-      features: [
-        "Fast Rust core engineered for instant directory listing and responsive dual-pane navigation.",
-        "Offline-first and LAN-safe configuration with zero cloud dependencies.",
-        "Includes a compact 1.05 MB Android APK release alongside desktop support."
-      ],
-      stack: ["Rust", "Android APK", "Windows", "Offline-First", "LAN-Safe"]
-    },
     DataPulse: {
       title: "DataPulse",
       kicker: "Android Utility · Offline",
@@ -106,6 +47,47 @@
         "Queries NetworkStatsManager + monotonic TrafficStats deltas for Dual-SIM Android 10–16."
       ],
       stack: ["Kotlin", "Material 3", "NetworkStatsManager", "WorkManager", "SQLite", "API 26–35"]
+    },
+    "foxy-file": {
+      title: "Foxy File",
+      kicker: "Android File Manager · Rust",
+      tag: "android-latest",
+      releaseTag: "android-latest",
+      size: "1.16 MB",
+      released: "2026-12-21",
+      language: "Rust / Android",
+      repoUrl: "https://github.com/FOXLIGO/foxy-file",
+      releaseUrl: "https://github.com/FOXLIGO/foxy-file/releases/tag/android-latest",
+      releaseLabel: "Download Android APK",
+      summary:
+        "A 100% offline, privacy-first, debloated Android file manager with built-in Local WiFi (LAN) file sharing. Strips external telemetry, update checks, and add-on clutter.",
+      features: [
+        "100% Offline: disables all external update checks, store checks, weather/calendar fetches, and external HTTP requests.",
+        "1-click Local WiFi (LAN) file sharing across devices on the same network.",
+        "Protected by a fresh 6-digit PIN, brute-force lockout, explicit Approve/Reject prompt, and path-traversal protection.",
+        "Includes Windows companion release on GitHub Releases; built under the MIT License."
+      ],
+      stack: ["Rust", "Android APK", "WiFi LAN Share", "6-Digit PIN", "MIT"]
+    },
+    android_kernel_xiaomi_msm8956: {
+      title: "Kenzo-OS Kernel (msm8956)",
+      kicker: "Linux 3.10.108 · GPLv2 Kernel Source",
+      tag: "v2.1 / v1.1",
+      size: "Source Tree",
+      released: "2026-12-20",
+      language: "C",
+      repoUrl: "https://github.com/FOXLIGO/android_kernel_xiaomi_msm8956",
+      releaseUrl: "https://github.com/FOXLIGO/kenzo-os-arrowos-8.1/releases",
+      releaseLabel: "Kernel AK3 Releases",
+      summary:
+        "Full GPLv2 Linux 3.10.108 kernel source tree for Xiaomi Redmi Note 3 (kenzo / kate, Android 8.1 Oreo). Powers both the Clean v1.1 (Magisk-safe) and SukiSU-Nova + Linux v4.0 OverlayFS v2.0/v2.1 builds.",
+      features: [
+        "Clean v1.1 baseline: -O2 optimization + crypto -O3, TCP Westwood+, MSG_FASTOPEN, LZ4, and WireGuard 1.0.20220627.",
+        "SukiSU-Nova v3.0.0 integration paired with backported Linux v4.0 OverlayFS v2.0 for systemless modules.",
+        "FQ_CODEL active queue management + native Android 8.1 SELinux v2.1 rules fix.",
+        "Power-button-only sleep guard on Goodix gf318m fingerprint and full touchscreen rail power-off on suspend."
+      ],
+      stack: ["C", "Linux 3.10.108", "MSM8956", "SukiSU-Nova", "OverlayFS", "FQ_CODEL", "GPLv2"]
     },
     Gallery: {
       title: "Gallery (One UI Style)",
@@ -149,26 +131,6 @@
       ],
       stack: ["Kotlin", "Quick Settings Tile", "AccessibilityService", "Root / su", "R8", "API 21–35+"]
     },
-    slimvideo: {
-      title: "SlimVideo",
-      kicker: "Hardware Video Compressor",
-      tag: "v2.3.0",
-      size: "19.55 MB",
-      released: "2026-11-17",
-      language: "Kotlin / TypeScript",
-      repoUrl: "https://github.com/FOXLIGO/slimvideo",
-      releaseUrl: "https://github.com/FOXLIGO/slimvideo/releases/latest",
-      releaseLabel: "Download APK",
-      summary:
-        "A 100% on-device hardware-accelerated video compressor for native Android and Web PWA. Uses dedicated GPU/VPU silicon through MediaCodec and Google Media3 Transformer instead of slow software encoders or cloud uploads.",
-      features: [
-        "Shrinks typical 700+ MB camera recordings down to ~8–15 MB (~4–5 MB in Ultra Saver mode).",
-        "Zero bytes leave the device — fully offline hardware encoding on Snapdragon, MediaTek, and Exynos.",
-        "Saves directly to Android MediaStore (Movies/SlimVideo) for immediate access in Gallery and WhatsApp.",
-        "Dual architecture combining native Android Kotlin pipeline and TypeScript/Capacitor Web PWA."
-      ],
-      stack: ["Kotlin", "TypeScript", "MediaCodec", "Media3 Transformer", "Capacitor", "PWA"]
-    },
     "image-studio": {
       title: "Image Studio",
       kicker: "Zero-Build Offline Web Suite",
@@ -189,6 +151,26 @@
         "Hardware-accelerated WebCodecs video compressor with Smart Auto, Target Size, and Custom presets."
       ],
       stack: ["JavaScript", "HTML5", "CSS3", "WebCodecs", "Canvas API", "MIT"]
+    },
+    slimvideo: {
+      title: "SlimVideo",
+      kicker: "Hardware Video Compressor",
+      tag: "v2.3.0",
+      size: "19.55 MB",
+      released: "2026-11-17",
+      language: "Kotlin / TypeScript",
+      repoUrl: "https://github.com/FOXLIGO/slimvideo",
+      releaseUrl: "https://github.com/FOXLIGO/slimvideo/releases/latest",
+      releaseLabel: "Download APK",
+      summary:
+        "A 100% on-device hardware-accelerated video compressor for native Android and Web PWA. Uses dedicated GPU/VPU silicon through MediaCodec and Google Media3 Transformer instead of slow software encoders or cloud uploads.",
+      features: [
+        "Shrinks typical 700+ MB camera recordings down to ~8–15 MB (~4–5 MB in Ultra Saver mode).",
+        "Zero bytes leave the device — fully offline hardware encoding on Snapdragon, MediaTek, and Exynos.",
+        "Saves directly to Android MediaStore (Movies/SlimVideo) for immediate access in Gallery and WhatsApp.",
+        "Dual architecture combining native Android Kotlin pipeline and TypeScript/Capacitor Web PWA."
+      ],
+      stack: ["Kotlin", "TypeScript", "MediaCodec", "Media3 Transformer", "Capacitor", "PWA"]
     },
     "ScreenRecorder-": {
       title: "ScreenRecorder-",
@@ -268,29 +250,49 @@
   });
 
   /* ---------------------------------------------------------
-     Header scroll state + active section link
+     Header scroll state (rAF-throttled, zero layout reads)
      --------------------------------------------------------- */
   const navShell = document.getElementById("navShell");
   const navLinks = Array.from(document.querySelectorAll(".nav__link"));
-  const sections = navLinks
-    .map((a) => document.querySelector(a.getAttribute("href")))
-    .filter(Boolean);
+  let scrollTicking = false;
 
-  function onScroll() {
+  function updateNavScroll() {
+    scrollTicking = false;
     if (navShell) {
       navShell.classList.toggle("is-scrolled", window.scrollY > 36);
     }
-    const y = window.scrollY + 180;
-    let activeId = sections[0]?.id || "";
-    for (const sec of sections) {
-      if (sec.offsetTop <= y) activeId = sec.id;
-    }
-    navLinks.forEach((a) => {
-      a.classList.toggle("is-active", a.getAttribute("href") === `#${activeId}`);
-    });
   }
-  window.addEventListener("scroll", onScroll, { passive: true });
-  onScroll();
+
+  window.addEventListener(
+    "scroll",
+    () => {
+      if (!scrollTicking) {
+        scrollTicking = true;
+        requestAnimationFrame(updateNavScroll);
+      }
+    },
+    { passive: true }
+  );
+  updateNavScroll();
+
+  if ("IntersectionObserver" in window) {
+    const sections = navLinks
+      .map((a) => document.querySelector(a.getAttribute("href")))
+      .filter(Boolean);
+    const navObserver = new IntersectionObserver(
+      (entries) => {
+        for (const entry of entries) {
+          if (!entry.isIntersecting) continue;
+          const id = entry.target.id;
+          navLinks.forEach((a) => {
+            a.classList.toggle("is-active", a.getAttribute("href") === `#${id}`);
+          });
+        }
+      },
+      { rootMargin: "-35% 0px -55% 0px" }
+    );
+    sections.forEach((sec) => navObserver.observe(sec));
+  }
 
   /* ---------------------------------------------------------
      Scroll reveal observer
@@ -307,38 +309,11 @@
           io.unobserve(entry.target);
         });
       },
-      { threshold: 0.08, rootMargin: "0px 0px -24px 0px" }
+      { threshold: 0.05, rootMargin: "0px 0px -12px 0px" }
     );
-    reveals.forEach((el, idx) => {
-      if (el.closest(".bento")) {
-        el.style.transitionDelay = `${Math.min(idx % 3, 2) * 55}ms`;
-      }
-      io.observe(el);
-    });
+    reveals.forEach((el) => io.observe(el));
   } else {
     reveals.forEach((el) => el.classList.add("is-in"));
-  }
-
-  /* ---------------------------------------------------------
-     Cursor-reactive optical glass spotlight on bento cards
-     --------------------------------------------------------- */
-  if (!prefersReduced && window.matchMedia("(pointer: fine)").matches) {
-    document.querySelectorAll(".card").forEach((card) => {
-      let raf = 0;
-      let lastX = 0;
-      let lastY = 0;
-      card.addEventListener("pointermove", (e) => {
-        const rect = card.getBoundingClientRect();
-        lastX = e.clientX - rect.left;
-        lastY = e.clientY - rect.top;
-        if (raf) return;
-        raf = requestAnimationFrame(() => {
-          card.style.setProperty("--mx", `${lastX}px`);
-          card.style.setProperty("--my", `${lastY}px`);
-          raf = 0;
-        });
-      });
-    });
   }
 
   /* ---------------------------------------------------------
@@ -468,17 +443,17 @@
   function applyLiveData(data) {
     if (!data || !data.repos) return;
 
-    const skip = new Set([OWNER.toLowerCase(), `${OWNER.toLowerCase()}.github.io`]);
-    const publicProjects = data.repos.filter(
-      (r) => !r.private && !r.fork && !r.archived && !skip.has(r.name.toLowerCase())
+    const showcasedNames = new Set(Object.keys(PROJECTS));
+    const showcasedRepos = data.repos.filter(
+      (r) => !r.private && !r.fork && !r.archived && showcasedNames.has(r.name)
     );
 
     const repoCountBadge = document.getElementById("repoCountBadge");
-    if (repoCountBadge && publicProjects.length > 0) {
-      repoCountBadge.textContent = `${publicProjects.length} repos`;
+    if (repoCountBadge && showcasedRepos.length > 0) {
+      repoCountBadge.textContent = `${showcasedRepos.length} showcased`;
     }
 
-    const latestPush = publicProjects
+    const latestPush = showcasedRepos
       .map((r) => r.pushed_at)
       .filter(Boolean)
       .sort()
@@ -488,7 +463,7 @@
       lastPushedEl.textContent = formatMonthYear(latestPush);
     }
 
-    for (const r of publicProjects) {
+    for (const r of showcasedRepos) {
       const entry = PROJECTS[r.name];
       if (!entry) continue;
       entry.stars = r.stargazers_count || 0;
@@ -555,14 +530,17 @@
       if (!res.ok) return;
       const repos = await res.json();
 
-      const releaseTargets = Object.keys(PROJECTS).filter((k) => PROJECTS[k].releaseUrl);
+      const releaseTargets = Object.keys(PROJECTS).filter(
+        (k) => PROJECTS[k].releaseUrl && PROJECTS[k].releaseUrl.includes("/releases/")
+      );
       const releases = {};
       await Promise.allSettled(
         releaseTargets.map(async (name) => {
-          const r = await fetch(
-            `https://api.github.com/repos/${OWNER}/${name}/releases/latest`,
-            { headers: { Accept: "application/vnd.github+json" } }
-          );
+          const entry = PROJECTS[name];
+          const url = entry.releaseTag
+            ? `https://api.github.com/repos/${OWNER}/${name}/releases/tags/${entry.releaseTag}`
+            : `https://api.github.com/repos/${OWNER}/${name}/releases/latest`;
+          const r = await fetch(url, { headers: { Accept: "application/vnd.github+json" } });
           if (r.ok) releases[name] = await r.json();
         })
       );
@@ -581,9 +559,6 @@
 
   syncGitHub();
 
-  /* ---------------------------------------------------------
-     Subtle console note for engineers inspecting DevTools
-     --------------------------------------------------------- */
   console.log(
     "%cFOXLIGO%c  Small, fast software that stays offline.\n%chttps://github.com/FOXLIGO",
     "background:#e8943a;color:#09090b;font-weight:700;padding:3px 8px;border-radius:4px;font-family:monospace;",
