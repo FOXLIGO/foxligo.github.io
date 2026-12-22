@@ -7,26 +7,84 @@
 
   const PROJECTS = {
     "kenzo-os-arrowos-8.1": {
-      title: "Kenzo OS (ArrowOS 8.1)",
+      title: "Kenzo OS v2.0 (ArrowOS 8.1)",
       kicker: "Custom ROM & Linux Kernel",
-      tag: "v1.2.0",
-      size: "509.47 MB",
-      released: "2026-12-18",
+      tag: "v2.0.0",
+      size: "495.1 MB",
+      released: "2026-12-20",
       language: "Python / Shell",
       repoUrl: "https://github.com/FOXLIGO/kenzo-os-arrowos-8.1",
       releaseUrl: "https://github.com/FOXLIGO/kenzo-os-arrowos-8.1/releases/latest",
-      releaseLabel: "Download ROM ZIP",
-      checksum: "D46438A2862324786E15E8CFE517D76D21184611735ADEF9AB6377E9BF1BB3DC",
+      releaseLabel: "Download v2.0",
       summary:
-        "A lightweight, Wi-Fi-only, thermally tuned slim edition built on ArrowOS 8.1 (Android 8.1.0 Oreo) for Xiaomi Redmi Note 3 (kenzo / kate, 3 GB / 32 GB Snapdragon 650). Rebuilds the raw ext4 system image physically instead of merely deleting APKs at recovery time.",
+        "A lightweight, Wi-Fi-only, thermally tuned slim edition built on ArrowOS 8.1 (Android 8.1.0 Oreo) for Xiaomi Redmi Note 3 (kenzo / kate, 3 GB / 32 GB Snapdragon 650). Rebuilds the raw ext4 system image physically and ships with Kernel v2.0 (SukiSU-Nova + Linux 4.0 OverlayFS).",
       features: [
         "Physically strips 60 bloat directories (50 inside system.new.dat.br + 10 OpenGApps setup items).",
-        "Includes Kenzo-OS Kernel v1.1 (3.10.108, -O2 + crypto -O3, TCP Westwood+, WireGuard 1.0.20220627, power-button-only wake).",
-        "Bakes in Cromite SystemWebView 138.0.7204.169 and a 142 KB custom Cuts boot animation.",
+        "Includes Kernel v2.0 (SukiSU-Nova v3.0.0 + Linux v4.0 OverlayFS) plus standalone v2.1 (FQ_CODEL + native 8.1 SELinux) and Magisk-safe v1.1.",
+        "Bakes in Cromite SystemWebView 138.0.7204.169, custom Kenzo OS splash logo, and 142 KB Cuts boot animation.",
         "Verified 25.62s–29.00s boot time, 26.2°C–32.0°C idle/charging thermals, and 1,009–1,268 MB free RAM + LZ4 ZRAM.",
-        "Full upstream kernel base + 22 clean git format-patch commits and standalone AnyKernel3 flasher."
+        "Full GPLv2 kernel source repository + 22 clean git format-patch commits and AnyKernel3 flashers."
       ],
-      stack: ["ArrowOS 8.1", "Linux 3.10.108", "Python", "Shell", "AnyKernel3", "debugfs / img2sdat", "Cromite 138"]
+      stack: ["ArrowOS 8.1", "Linux 3.10.108", "SukiSU-Nova", "OverlayFS", "Python", "AnyKernel3", "Cromite 138"]
+    },
+    android_kernel_xiaomi_msm8956: {
+      title: "Kenzo-OS Kernel (msm8956)",
+      kicker: "Linux 3.10.108 · GPLv2 Kernel Source",
+      tag: "v2.1 / v1.1",
+      size: "Source Tree",
+      released: "2026-12-20",
+      language: "C",
+      repoUrl: "https://github.com/FOXLIGO/android_kernel_xiaomi_msm8956",
+      releaseUrl: "https://github.com/FOXLIGO/kenzo-os-arrowos-8.1/releases",
+      releaseLabel: "Kernel AK3 Releases",
+      summary:
+        "Full GPLv2 Linux 3.10.108 kernel source tree for Xiaomi Redmi Note 3 (kenzo / kate, Android 8.1 Oreo). Powers both the Clean v1.1 (Magisk-safe) and SukiSU-Nova + Linux v4.0 OverlayFS v2.0/v2.1 builds.",
+      features: [
+        "Clean v1.1 baseline: -O2 optimization + crypto -O3, TCP Westwood+, MSG_FASTOPEN, LZ4, and WireGuard 1.0.20220627.",
+        "SukiSU-Nova v3.0.0 integration paired with backported Linux v4.0 OverlayFS v2.0 for systemless modules.",
+        "FQ_CODEL active queue management + native Android 8.1 SELinux v2.1 rules fix.",
+        "Power-button-only sleep guard on Goodix gf318m fingerprint and full touchscreen rail power-off on suspend."
+      ],
+      stack: ["C", "Linux 3.10.108", "MSM8956", "SukiSU-Nova", "OverlayFS", "FQ_CODEL", "GPLv2"]
+    },
+    "foxy-file": {
+      title: "Foxy File",
+      kicker: "Rust · Windows & Android File Manager",
+      tag: "windows-latest",
+      size: "93.71 MB",
+      released: "2026-12-21",
+      language: "Rust",
+      repoUrl: "https://github.com/FOXLIGO/foxy-file",
+      releaseUrl: "https://github.com/FOXLIGO/foxy-file/releases/latest",
+      releaseLabel: "Latest Release",
+      summary:
+        "A 100% offline, privacy-first, debloated file manager for Windows and Android with built-in Local WiFi (LAN) file sharing. Strips all telemetry, external update checks, online add-ons, and non-English bloat.",
+      features: [
+        "100% Offline: disables all external update checks, store checks, weather/calendar fetches, and external HTTP requests.",
+        "1-click PC + Android WiFi LAN sharing on the same network.",
+        "Protected by a fresh 6-digit PIN, brute-force lockout, explicit Approve/Reject prompt, and path-traversal protection.",
+        "English-only debloated build based on gelenmedya/rustyfiles under the MIT License."
+      ],
+      stack: ["Rust", "Windows x64", "Android", "WiFi LAN Share", "6-Digit PIN", "MIT"]
+    },
+    "rusty-file": {
+      title: "Rusty File",
+      kicker: "Rust · Offline-First File Manager",
+      tag: "android-latest",
+      size: "1.05 MB",
+      released: "2026-12-21",
+      language: "Rust",
+      repoUrl: "https://github.com/FOXLIGO/rusty-file",
+      releaseUrl: "https://github.com/FOXLIGO/rusty-file/releases/latest",
+      releaseLabel: "Download APK",
+      summary:
+        "Custom offline-first and LAN-safe file manager build based on rustyfiles — combining tabs, dual panes, fast archive browsing, and a lightweight 1.05 MB Android APK release.",
+      features: [
+        "Fast Rust core engineered for instant directory listing and responsive dual-pane navigation.",
+        "Offline-first and LAN-safe configuration with zero cloud dependencies.",
+        "Includes a compact 1.05 MB Android APK release alongside desktop support."
+      ],
+      stack: ["Rust", "Android APK", "Windows", "Offline-First", "LAN-Safe"]
     },
     DataPulse: {
       title: "DataPulse",
@@ -450,8 +508,9 @@
           const tagEl = card.querySelector('[data-bind="tag"]');
           if (tagEl) tagEl.textContent = rel.tag_name;
         }
-        const preferred =
-          rel.assets?.find((a) => /\.(apk|zip)$/i.test(a.name)) || rel.assets?.[0];
+        const preferred = rel.assets
+          ?.filter((a) => /\.(apk|zip|exe)$/i.test(a.name))
+          .sort((a, b) => (b.size || 0) - (a.size || 0))[0] || rel.assets?.[0];
         const sizeLabel = preferred ? formatBytesMB(preferred.size) : null;
         if (sizeLabel) {
           entry.size = sizeLabel;
