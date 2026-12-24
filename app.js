@@ -2,30 +2,72 @@
   "use strict";
 
   const OWNER = "FOXLIGO";
-  const CACHE_KEY = "foxligo_gh_cache_v2";
+  const CACHE_KEY = "foxligo_gh_cache_v3";
   const CACHE_TTL_MS = 15 * 60 * 1000;
 
   const PROJECTS = {
+    "AL-AX3-751S_V1.5-A33-CustomOS": {
+      title: "FOXY OS v1.0.1 (Allwinner A33)",
+      kicker: "Custom Android 5.1.1 OS · Tablet",
+      tag: "v1.0.1",
+      size: "233.1 MB",
+      released: "2026-12-24",
+      language: "Python / Shell",
+      repoUrl: "https://github.com/FOXLIGO/AL-AX3-751S_V1.5-A33-CustomOS",
+      releaseUrl: "https://github.com/FOXLIGO/AL-AX3-751S_V1.5-A33-CustomOS/releases/latest",
+      releaseLabel: "Download v1.0.1",
+      summary:
+        "Ultra-lean, fast-booting, offline-first Android 5.1.1 Custom OS paired with custom FoxyKernel V5.1 (Linux 3.4.39) for the 7-inch Allwinner A33 tablet (AL-AX3-751S_V1.5, 512 MB DDR3L, 8 GB Raw NAND).",
+      features: [
+        "Eliminates the stock 20–25 min /cache/swapfile first-boot stall down to ~30s boot.",
+        "Ships FoxyKernel V5.1: 1344 MHz CPU, 408 MHz GPU, locked 456 MHz RAM, 256 MB ZRAM, and 900 mA AXP223 charging.",
+        "5.5 GB /data partition (5.3 GB free), clean [Back] [Home] [Recents] navbar, and 2026 FOXY Tab A33 branding.",
+        "Built-in FOXY Launcher v1.0.4, Thermal Control v1.0.0, FoxyBillingStub (8.4 KB), and smart first-boot defaults.",
+        "Includes real device screenshots and PhoenixSuit V1.19 flashing guide."
+      ],
+      stack: ["Android 5.1.1", "Allwinner A33", "FoxyKernel V5.1", "Python", "PhoenixSuit", "ZRAM"]
+    },
+    "AL-AX3-751S_V1.5-kernel-3.4.39": {
+      title: "FoxyKernel V5.1 (Linux 3.4.39)",
+      kicker: "Linux 3.4.39 · Reproducible Build Kit",
+      tag: "v5.1-foxy-kernel",
+      size: "13.49 MB",
+      released: "2026-12-24",
+      language: "Shell / C",
+      repoUrl: "https://github.com/FOXLIGO/AL-AX3-751S_V1.5-kernel-3.4.39",
+      releaseUrl: "https://github.com/FOXLIGO/AL-AX3-751S_V1.5-kernel-3.4.39/releases/latest",
+      releaseLabel: "Download boot.fex",
+      summary:
+        "A-to-Z reproducible, ABI-compatible custom Linux 3.4.39 kernel build kit (FoxyKernel@FOXY-OS) for Allwinner A33 (AL-AX3-751S_V1.5) passing a strict 6,065-symbol CRC gate against all 7 core stock .ko modules.",
+      features: [
+        "Compiled with official Android 5.1.1 arm-eabi-4.8 (-O2 -march=armv7-a -mtune=cortex-a7); Image is 493,680 B smaller than V3.",
+        "Writable 88°C / 96°C thermal trip points with 110°C critical trip permanently read-only (0444).",
+        "Kernel-level SELinux Permissive patch with zero CRC impact + [noop] I/O scheduler & read_ahead_kb=256.",
+        "Includes patches, ABI-safe config, ramdisk boot script (a33_roomage.sh), and verification reports."
+      ],
+      stack: ["Linux 3.4.39", "Allwinner A33", "ARMv7", "GCC 4.8", "Shell", "Patches"]
+    },
     "kenzo-os-arrowos-8.1": {
-      title: "Kenzo OS v2.0 (ArrowOS 8.1)",
-      kicker: "Custom ROM & Linux Kernel",
-      tag: "v2.0.0",
-      size: "495.1 MB",
-      released: "2026-12-20",
+      title: "Kenzo OS v2.0.1 (ArrowOS 8.1)",
+      kicker: "Custom ROM & Baked Kernel v2.1",
+      tag: "v2.0.1",
+      size: "495.2 MB",
+      released: "2026-12-22",
       language: "Python / Shell",
       repoUrl: "https://github.com/FOXLIGO/kenzo-os-arrowos-8.1",
       releaseUrl: "https://github.com/FOXLIGO/kenzo-os-arrowos-8.1/releases/latest",
-      releaseLabel: "Download v2.0",
+      releaseLabel: "Download v2.0.1",
+      checksum: "CE80DBBB52E170CE733438773EB99E18A68AEA2CE9FF7EF6D1DAB27769D6F8D3",
       summary:
-        "A lightweight, Wi-Fi-only, thermally tuned slim edition built on ArrowOS 8.1 (Android 8.1.0 Oreo) for Xiaomi Redmi Note 3 (kenzo / kate, 3 GB / 32 GB Snapdragon 650). Rebuilds the raw ext4 system image physically and ships with Kernel v2.0 (SukiSU-Nova + Linux 4.0 OverlayFS).",
+        "Final polished Wi-Fi-only, thermally tuned Android 8.1.0 Oreo custom ROM for Xiaomi Redmi Note 3 (kenzo / kate), baking Kenzo-OS Kernel v2.1 directly into boot.img.",
       features: [
         "Physically strips 60 bloat directories (50 inside system.new.dat.br + 10 OpenGApps setup items).",
-        "Includes Kernel v2.0 (SukiSU-Nova v3.0.0 + Linux v4.0 OverlayFS) plus standalone v2.1 (FQ_CODEL + native 8.1 SELinux) and Magisk-safe v1.1.",
-        "Bakes in Cromite SystemWebView 138.0.7204.169, custom Kenzo OS splash logo, and 142 KB Cuts boot animation.",
+        "Bakes in Kernel v2.1: SukiSU-Nova v3.0.0 + backported Linux v4.0 OverlayFS + FQ_CODEL + native 8.1 rules.c SELinux fix.",
+        "Includes Cromite SystemWebView 138.0.7204.169, custom Kenzo OS splash logo, and 142 KB Cuts boot animation.",
         "Verified 25.62s–29.00s boot time, 26.2°C–32.0°C idle/charging thermals, and 1,009–1,268 MB free RAM + LZ4 ZRAM.",
-        "Full GPLv2 kernel source repository + 22 clean git format-patch commits and AnyKernel3 flashers."
+        "Magisk-safe Kernel v1.1 (no SukiSU) also available alongside full GPLv2 source repo."
       ],
-      stack: ["ArrowOS 8.1", "Linux 3.10.108", "SukiSU-Nova", "OverlayFS", "Python", "AnyKernel3", "Cromite 138"]
+      stack: ["ArrowOS 8.1", "Linux 3.10.108", "SukiSU-Nova", "OverlayFS", "FQ_CODEL", "Cromite 138"]
     },
     DataPulse: {
       title: "DataPulse",
@@ -88,6 +130,64 @@
         "Power-button-only sleep guard on Goodix gf318m fingerprint and full touchscreen rail power-off on suspend."
       ],
       stack: ["C", "Linux 3.10.108", "MSM8956", "SukiSU-Nova", "OverlayFS", "FQ_CODEL", "GPLv2"]
+    },
+    "FOXY-OS-Launcher": {
+      title: "FOXY OS Launcher",
+      kicker: "Pure Java · Android 5.1.1 Home",
+      tag: "v1.0.4",
+      size: "0.07 MB",
+      released: "2026-12-24",
+      language: "Java",
+      repoUrl: "https://github.com/FOXLIGO/FOXY-OS-Launcher",
+      releaseUrl: "https://github.com/FOXLIGO/FOXY-OS-Launcher/releases/latest",
+      releaseLabel: "Download APK",
+      summary:
+        "Ultra-lightweight ~70 KB native Android 5.1.1 (API 22) Home Launcher tailored for the Allwinner A33 tablet (1024×600, 512 MB RAM) using pure Java and standard Android Views only.",
+      features: [
+        "Zero AndroidX, Compose, or WebView bloat (~10 MB runtime PSS).",
+        "Compact top bar with live clock, 3s Temp & Clock pill (taps straight into Thermal Control), and Settings button.",
+        "4 category tabs: Games, Books, PC Display, and All Apps with landscape 5-column / portrait 3-column grids.",
+        "Long-press menu to pin/move apps across categories, reset to auto, open App Info, or uninstall.",
+        "Built via GitHub Actions using Android SDK build tools (aapt2, javac, d8, zipalign)."
+      ],
+      stack: ["Java", "Android Views", "API 22", "Allwinner A33", "FOXY OS", "CI Build"]
+    },
+    "A33-Thermal-Control": {
+      title: "A33 Thermal Control",
+      kicker: "Android 5.1.1 · Hardware Tuning",
+      tag: "v1.0.0",
+      size: "~10 MB PSS",
+      released: "2026-12-24",
+      language: "Java",
+      repoUrl: "https://github.com/FOXLIGO/A33-Thermal-Control",
+      releaseUrl: null,
+      releaseLabel: null,
+      summary:
+        "Ultra-lightweight native Android 5.1.1 thermal, CPU, GPU, and RAM controller built specifically for the Allwinner A33 tablet running FoxyKernel V5.1.",
+      features: [
+        "Displays live V5.1 CPU, GPU, RAM, and thermal telemetry.",
+        "Provides preset profiles and slider controls for thermal trip points and clocks.",
+        "Integrates directly with FOXY OS Launcher's live temperature pill."
+      ],
+      stack: ["Java", "Android 5.1.1", "Allwinner A33", "FoxyKernel V5.1", "Thermal"]
+    },
+    "FOXY-OS-Extras": {
+      title: "FOXY OS Extras",
+      kicker: "SystemUI Overlay & Offline Stub",
+      tag: "RRO + Stub",
+      size: "8.4 KB stub",
+      released: "2026-12-24",
+      language: "Java",
+      repoUrl: "https://github.com/FOXLIGO/FOXY-OS-Extras",
+      releaseUrl: null,
+      releaseLabel: null,
+      summary:
+        "Companion repository containing the SystemUI navbar RRO overlay and the offline Play Billing stub (`FoxyBillingStub`, `com.android.vending`, 8.4 KB) for de-Googled FOXY OS on Allwinner A33.",
+      features: [
+        "Platform SystemUI navbar customization removing unused [Vol-] / [Vol+] keys for a clean centered bar.",
+        "8.4 KB offline Play Billing stub so apps/games expecting IabHelper launch without NPE crashes."
+      ],
+      stack: ["Java", "RRO Overlay", "SystemUI", "Allwinner A33", "FOXY OS"]
     },
     Gallery: {
       title: "Gallery (One UI Style)",
@@ -484,7 +584,7 @@
           if (tagEl) tagEl.textContent = rel.tag_name;
         }
         const preferred = rel.assets
-          ?.filter((a) => /\.(apk|zip|exe)$/i.test(a.name))
+          ?.filter((a) => /\.(apk|zip|fex|exe)$/i.test(a.name))
           .sort((a, b) => (b.size || 0) - (a.size || 0))[0] || rel.assets?.[0];
         const sizeLabel = preferred ? formatBytesMB(preferred.size) : null;
         if (sizeLabel) {
@@ -493,7 +593,10 @@
             const sizeEl = card.querySelector('[data-bind="size"]');
             if (sizeEl) sizeEl.textContent = sizeLabel;
           }
-          if (r.name === "SnapTile") {
+          if (r.name === "FOXY-OS-Launcher") {
+            const el = document.getElementById("statLauncherSize");
+            if (el) el.textContent = sizeLabel;
+          } else if (r.name === "SnapTile") {
             const el = document.getElementById("statSnapSize");
             if (el) el.textContent = sizeLabel;
           } else if (r.name === "Gallery") {
