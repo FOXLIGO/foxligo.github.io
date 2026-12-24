@@ -4,7 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Foxligo (FOXLIGO) — Android Developer, Custom ROMs &amp; Offline Tools</title>
-  <meta name="description" content="Official developer portfolio for Foxligo (FOXLIGO, formerly slayergaming47786-cyber) — lightweight offline-first Android apps, Foxy File, Kenzo OS &amp; Kernel, and WebCodecs media utilities." />
+  <meta name="description" content="Official developer portfolio for Foxligo (FOXLIGO, formerly slayergaming47786-cyber) — FOXY OS (Allwinner A33), Kenzo OS v2.0.1 (Redmi Note 3), Foxy File, DataPulse, Gallery, SnapTile, SlimVideo, and Image Studio." />
   <meta name="robots" content="index, follow" />
   <meta name="theme-color" content="#08080a" />
   <meta name="google-site-verification" content="5G63FzSZEY9SGyUazeLyYteKXsMttwPeikCQRzc7wcw" />
@@ -13,7 +13,7 @@
 
   <meta property="og:type" content="profile" />
   <meta property="og:title" content="Foxligo (FOXLIGO) — Small, Fast Software That Stays Offline" />
-  <meta property="og:description" content="Independent Android &amp; web developer building lightweight Kotlin &amp; Rust apps, on-device media tools, and stripped-down custom ROMs &amp; kernels." />
+  <meta property="og:description" content="Independent Android &amp; systems developer building lightweight Kotlin/Java/Rust apps, custom Linux kernels, FOXY OS, Kenzo OS, and on-device media tools." />
   <meta property="og:url" content="https://foxligo.github.io/" />
   <meta property="og:image" content="https://foxligo.github.io/og-image.png" />
   <meta property="og:image:width" content="1200" />
@@ -23,14 +23,14 @@
 
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:title" content="Foxligo (FOXLIGO) — Android Developer, Custom ROMs &amp; Offline Tools" />
-  <meta name="twitter:description" content="Lightweight offline-first Android utilities, Foxy File, WebCodecs media tools, and custom ROMs &amp; kernels on GitHub." />
+  <meta name="twitter:description" content="FOXY OS, Kenzo OS v2.0.1, Foxy File, ultra-light Android apps, custom Linux kernels, and WebCodecs media tools on GitHub." />
   <meta name="twitter:image" content="https://foxligo.github.io/og-image.png" />
 
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet" />
 
-  <link rel="stylesheet" href="styles.css?v=20261222b" />
+  <link rel="stylesheet" href="styles.css?v=20261225" />
 
   <script>document.documentElement.classList.add("js");</script>
 
@@ -48,13 +48,15 @@
           "https://github.com/FOXLIGO"
         ],
         "jobTitle": "Android, Systems & Web Developer",
-        "description": "Independent Android, systems, and web developer on GitHub (FOXLIGO) building lightweight offline-first apps, media utilities, and custom ROMs & kernels.",
+        "description": "Independent Android, systems, and web developer on GitHub (FOXLIGO) building lightweight offline-first apps, custom Android ROMs, Linux kernels, and media utilities.",
         "knowsAbout": [
           "Android Development",
           "Kotlin",
+          "Java",
           "Rust",
           "Linux Kernel",
           "Custom ROMs",
+          "Allwinner A33",
           "Material 3",
           "MediaCodec",
           "Media3",
@@ -83,8 +85,34 @@
             "position": 1,
             "item": {
               "@type": "SoftwareSourceCode",
+              "name": "AL-AX3-751S_V1.5-A33-CustomOS",
+              "description": "FOXY OS v1.0.1 — Ultra-lean offline Android 5.1.1 Custom OS ROM and live-verified FoxyKernel V5.1 for Allwinner A33 tablet (AL-AX3-751S_V1.5).",
+              "programmingLanguage": "Python",
+              "codeRepository": "https://github.com/FOXLIGO/AL-AX3-751S_V1.5-A33-CustomOS",
+              "url": "https://foxligo.github.io/#foxy-os",
+              "author": { "@id": "https://foxligo.github.io/#person" }
+            }
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "item": {
+              "@type": "SoftwareSourceCode",
+              "name": "AL-AX3-751S_V1.5-kernel-3.4.39",
+              "description": "FoxyKernel V5.1 (Linux 3.4.39) custom kernel build guide, configs, patches, and verification reports for Allwinner A33 tablet.",
+              "programmingLanguage": "Shell",
+              "codeRepository": "https://github.com/FOXLIGO/AL-AX3-751S_V1.5-kernel-3.4.39",
+              "url": "https://foxligo.github.io/#foxy-kernel",
+              "author": { "@id": "https://foxligo.github.io/#person" }
+            }
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "item": {
+              "@type": "SoftwareSourceCode",
               "name": "kenzo-os-arrowos-8.1",
-              "description": "Kenzo OS v2.0 — Lightweight, Wi-Fi-only, thermally tuned Custom ROM for Xiaomi Redmi Note 3 (kenzo/kate) based on ArrowOS 8.1 with SukiSU-Nova and Linux 4.0 OverlayFS.",
+              "description": "Kenzo OS v2.0.1 — Lightweight, Wi-Fi-only, thermally tuned Custom ROM for Xiaomi Redmi Note 3 (kenzo/kate) based on ArrowOS 8.1 with Kernel v2.1 baked in.",
               "programmingLanguage": "Python",
               "codeRepository": "https://github.com/FOXLIGO/kenzo-os-arrowos-8.1",
               "url": "https://foxligo.github.io/#kenzo-os",
@@ -93,7 +121,7 @@
           },
           {
             "@type": "ListItem",
-            "position": 2,
+            "position": 4,
             "item": {
               "@type": "SoftwareSourceCode",
               "name": "DataPulse",
@@ -106,7 +134,7 @@
           },
           {
             "@type": "ListItem",
-            "position": 3,
+            "position": 5,
             "item": {
               "@type": "SoftwareSourceCode",
               "name": "foxy-file",
@@ -119,11 +147,11 @@
           },
           {
             "@type": "ListItem",
-            "position": 4,
+            "position": 6,
             "item": {
               "@type": "SoftwareSourceCode",
               "name": "android_kernel_xiaomi_msm8956",
-              "description": "Kenzo-OS Kernel (Linux 3.10.108) for Xiaomi Redmi Note 3 (kenzo/kate, Android 8.1) with Clean v1.1, SukiSU-Nova + Linux v4.0 OverlayFS v2.0, and FQ_CODEL + native 8.1 SELinux v2.1.",
+              "description": "Kenzo-OS Kernel (Linux 3.10.108) source tree for Xiaomi Redmi Note 3 (kenzo/kate, Android 8.1) with Clean v1.1, SukiSU-Nova + OverlayFS v2.0, and FQ_CODEL v2.1.",
               "programmingLanguage": "C",
               "codeRepository": "https://github.com/FOXLIGO/android_kernel_xiaomi_msm8956",
               "url": "https://foxligo.github.io/#kenzo-kernel",
@@ -132,7 +160,46 @@
           },
           {
             "@type": "ListItem",
-            "position": 5,
+            "position": 7,
+            "item": {
+              "@type": "SoftwareSourceCode",
+              "name": "FOXY-OS-Launcher",
+              "description": "Ultra-lightweight pure-Java Android 5.1.1 Home Launcher for Allwinner A33 / FOXY OS with live temperature/clock pill and 4 category tabs.",
+              "programmingLanguage": "Java",
+              "codeRepository": "https://github.com/FOXLIGO/FOXY-OS-Launcher",
+              "url": "https://foxligo.github.io/#foxy-launcher",
+              "author": { "@id": "https://foxligo.github.io/#person" }
+            }
+          },
+          {
+            "@type": "ListItem",
+            "position": 8,
+            "item": {
+              "@type": "SoftwareSourceCode",
+              "name": "A33-Thermal-Control",
+              "description": "Ultra-lightweight native Android 5.1.1 thermal/CPU/GPU/RAM controller for Allwinner A33.",
+              "programmingLanguage": "Java",
+              "codeRepository": "https://github.com/FOXLIGO/A33-Thermal-Control",
+              "url": "https://foxligo.github.io/#a33-thermal",
+              "author": { "@id": "https://foxligo.github.io/#person" }
+            }
+          },
+          {
+            "@type": "ListItem",
+            "position": 9,
+            "item": {
+              "@type": "SoftwareSourceCode",
+              "name": "FOXY-OS-Extras",
+              "description": "SystemUI navbar RRO overlay and offline Play Billing stub for FOXY OS (Allwinner A33).",
+              "programmingLanguage": "Java",
+              "codeRepository": "https://github.com/FOXLIGO/FOXY-OS-Extras",
+              "url": "https://foxligo.github.io/#foxy-extras",
+              "author": { "@id": "https://foxligo.github.io/#person" }
+            }
+          },
+          {
+            "@type": "ListItem",
+            "position": 10,
             "item": {
               "@type": "SoftwareSourceCode",
               "name": "Gallery",
@@ -145,7 +212,7 @@
           },
           {
             "@type": "ListItem",
-            "position": 6,
+            "position": 11,
             "item": {
               "@type": "SoftwareSourceCode",
               "name": "SnapTile",
@@ -158,7 +225,7 @@
           },
           {
             "@type": "ListItem",
-            "position": 7,
+            "position": 12,
             "item": {
               "@type": "SoftwareSourceCode",
               "name": "image-studio",
@@ -171,7 +238,7 @@
           },
           {
             "@type": "ListItem",
-            "position": 8,
+            "position": 13,
             "item": {
               "@type": "SoftwareSourceCode",
               "name": "slimvideo",
@@ -184,7 +251,7 @@
           },
           {
             "@type": "ListItem",
-            "position": 9,
+            "position": 14,
             "item": {
               "@type": "SoftwareSourceCode",
               "name": "ScreenRecorder-",
@@ -243,11 +310,11 @@
       <div>
         <div class="eyebrow">
           <span class="eyebrow__line" aria-hidden="true"></span>
-          <span>FOXLIGO · Android, Media &amp; Custom ROMs</span>
+          <span>FOXLIGO · Android, Media, Kernels &amp; Custom ROMs</span>
         </div>
         <h1 class="hero__title">Small, fast software that stays <span>offline.</span></h1>
         <p class="hero__lead">
-          I'm <strong>Foxligo</strong> (<code>FOXLIGO</code>), an independent developer shipping lightweight Kotlin &amp; Rust Android utilities, hardware-accelerated media tools, and stripped-down custom ROMs &amp; kernels. No cloud uploads, no tracking, minimal RAM.
+          I'm <strong>Foxligo</strong> (<code>FOXLIGO</code>), an independent developer shipping lightweight Kotlin, Java &amp; Rust Android utilities, hardware-accelerated media tools, and stripped-down custom ROMs &amp; Linux kernels. No cloud uploads, no tracking, minimal RAM.
         </p>
         <div class="hero__actions">
           <a class="btn btn--primary" href="#projects">
@@ -282,10 +349,14 @@
               <div class="dossier__handle">github.com/FOXLIGO</div>
             </div>
           </div>
-          <span class="dossier__tag" id="repoCountBadge">9 showcased</span>
+          <span class="dossier__tag" id="repoCountBadge">14 showcased</span>
         </div>
 
         <div class="dossier__metrics">
+          <div class="metric">
+            <div class="metric__val metric__val--mono" id="statLauncherSize">0.07 MB</div>
+            <div class="metric__label">FOXY Launcher APK</div>
+          </div>
           <div class="metric">
             <div class="metric__val metric__val--mono" id="statSnapSize">0.15 MB</div>
             <div class="metric__label">SnapTile release APK</div>
@@ -293,10 +364,6 @@
           <div class="metric">
             <div class="metric__val metric__val--mono" id="statGallerySize">0.30 MB</div>
             <div class="metric__label">Gallery APK · API 14+</div>
-          </div>
-          <div class="metric">
-            <div class="metric__val metric__val--mono">25.62s</div>
-            <div class="metric__label">Kenzo OS cold boot</div>
           </div>
           <div class="metric">
             <div class="metric__val metric__val--mono">100%</div>
@@ -317,18 +384,18 @@
         <div>
           <div class="section__kicker">Selected Public Work</div>
           <h2 class="section__title" id="projectsHeading">Shipped repositories</h2>
-          <p class="section__sub">Open-source Android utilities, browser media tools, and custom ROM &amp; kernel engineering. Click Inspect on any card for specs and downloads.</p>
+          <p class="section__sub">Open-source Android utilities, browser media tools, and custom ROM &amp; kernel engineering. Click Inspect on any card for specs, checksums, and downloads.</p>
         </div>
 
         <div class="filters" role="tablist" aria-label="Filter projects by category">
           <button type="button" class="filter-btn is-active" data-filter="all" role="tab" aria-selected="true">
-            All <span class="filter-btn__count">9</span>
+            All <span class="filter-btn__count">14</span>
           </button>
           <button type="button" class="filter-btn" data-filter="android" role="tab" aria-selected="false">
-            Android <span class="filter-btn__count">6</span>
+            Android <span class="filter-btn__count">9</span>
           </button>
           <button type="button" class="filter-btn" data-filter="rom" role="tab" aria-selected="false">
-            ROM / Kernel <span class="filter-btn__count">2</span>
+            ROM / Kernel <span class="filter-btn__count">4</span>
           </button>
           <button type="button" class="filter-btn" data-filter="web" role="tab" aria-selected="false">
             Web <span class="filter-btn__count">2</span>
@@ -337,21 +404,95 @@
       </div>
 
       <div class="bento" id="bentoGrid">
-        <!-- 1. Kenzo OS v2.0 -->
+        <!-- Row 1: FOXY OS v1.0.1 (span-7) + FoxyKernel V5.1 (span-5) -->
+        <article class="card glass span-7 reveal" id="foxy-os" data-repo="AL-AX3-751S_V1.5-A33-CustomOS" data-categories="rom">
+          <div class="card__top">
+            <div class="card__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="3" width="16" height="18" rx="2.5"/><path d="M9 17h6"/><circle cx="12" cy="8" r="1.5"/></svg>
+            </div>
+            <div class="card__badges">
+              <span class="pill pill--amber" data-bind="tag">v1.0.1</span>
+              <span class="pill">Custom OS · A33</span>
+            </div>
+          </div>
+          <div class="card__body">
+            <h3 class="card__title card__title--lg">FOXY OS v1.0.1 (Allwinner A33)</h3>
+            <div class="card__meta">Python · Android 5.1.1 · FoxyKernel V5.1 · AL-AX3-751S_V1.5</div>
+            <p class="card__desc">Ultra-lean, fast-booting, offline-first Android 5.1.1 Custom OS for 512 MB RAM / 8 GB NAND Allwinner A33 tablets. Ships with FOXY Launcher v1.0.4, Thermal Control v1.0.0, FoxyBillingStub, and clean centered SystemUI navbar.</p>
+          </div>
+          <div class="visual-strip" aria-label="Verified FOXY OS specs">
+            <div>
+              <div class="vstat__num vstat__num--amber">~30s</div>
+              <div class="vstat__lbl">First boot</div>
+            </div>
+            <div>
+              <div class="vstat__num">1344 MHz</div>
+              <div class="vstat__lbl">CPU / 408 GPU</div>
+            </div>
+            <div>
+              <div class="vstat__num">5.3 GB</div>
+              <div class="vstat__lbl">Free /data</div>
+            </div>
+            <div>
+              <div class="vstat__num" data-bind="size">233.1 MB</div>
+              <div class="vstat__lbl">Firmware ZIP</div>
+            </div>
+          </div>
+          <div class="card__foot">
+            <div class="card__links">
+              <a class="text-link" href="https://github.com/FOXLIGO/AL-AX3-751S_V1.5-A33-CustomOS">
+                <span>Repo</span>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M7 17L17 7"/><path d="M8 7h9v9"/></svg>
+              </a>
+              <a class="text-link" href="https://github.com/FOXLIGO/AL-AX3-751S_V1.5-A33-CustomOS/releases/latest">Download v1.0.1</a>
+            </div>
+            <button type="button" class="inspect-btn" data-inspect="AL-AX3-751S_V1.5-A33-CustomOS">Inspect specs</button>
+          </div>
+        </article>
+
+        <article class="card glass span-5 reveal" id="foxy-kernel" data-repo="AL-AX3-751S_V1.5-kernel-3.4.39" data-categories="rom">
+          <div class="card__top">
+            <div class="card__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M4 17l6-6-6-6"/><path d="M12 19h8"/></svg>
+            </div>
+            <div class="card__badges">
+              <span class="pill pill--amber" data-bind="tag">v5.1-foxy-kernel</span>
+              <span class="pill" data-bind="size">13.49 MB</span>
+            </div>
+          </div>
+          <div class="card__body">
+            <h3 class="card__title">FoxyKernel V5.1 (Linux 3.4.39)</h3>
+            <div class="card__meta">Shell · Patches · GCC 4.8 · Allwinner A33</div>
+            <p class="card__desc">ABI-compatible reproducible Linux 3.4.39 kernel build kit with 6,065 CRC-gated symbols, writable 88°C/96°C trip points (110°C protected), 900 mA AXP223 charging, 256 MB ZRAM, and SELinux Permissive.</p>
+          </div>
+          <div class="size-callout">
+            <span class="size-callout__num">−493 KB</span>
+            <span class="size-callout__txt">Smaller Image vs V3</span>
+          </div>
+          <div class="card__foot">
+            <div class="card__links">
+              <a class="text-link" href="https://github.com/FOXLIGO/AL-AX3-751S_V1.5-kernel-3.4.39">Repo</a>
+              <a class="text-link" href="https://github.com/FOXLIGO/AL-AX3-751S_V1.5-kernel-3.4.39/releases/latest">boot.fex</a>
+            </div>
+            <button type="button" class="inspect-btn" data-inspect="AL-AX3-751S_V1.5-kernel-3.4.39">Inspect specs</button>
+          </div>
+        </article>
+
+        <!-- Row 2: Kenzo OS v2.0.1 (span-7) + DataPulse (span-5) -->
         <article class="card glass span-7 reveal" id="kenzo-os" data-repo="kenzo-os-arrowos-8.1" data-categories="rom">
           <div class="card__top">
             <div class="card__icon" aria-hidden="true">
               <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="6" y="6" width="12" height="12" rx="2"/><path d="M9 1v3M15 1v3M9 20v3M15 20v3M1 9h3M1 15h3M20 9h3M20 15h3"/><rect x="9.5" y="9.5" width="5" height="5" rx="0.5"/></svg>
             </div>
             <div class="card__badges">
-              <span class="pill pill--amber" data-bind="tag">v2.0.0</span>
+              <span class="pill pill--amber" data-bind="tag">v2.0.1</span>
               <span class="pill">Custom ROM</span>
             </div>
           </div>
           <div class="card__body">
-            <h3 class="card__title card__title--lg">Kenzo OS v2.0 (ArrowOS 8.1)</h3>
-            <div class="card__meta">Python · Shell · SukiSU-Nova · Redmi Note 3 (kenzo / kate)</div>
-            <p class="card__desc">Lightweight, Wi-Fi-only, thermally tuned slim build over ArrowOS 8.1 Oreo. Physically rebuilds the raw ext4 image to strip 60 bloat directories and ships with Kernel v2.0 (SukiSU-Nova + Linux 4.0 OverlayFS) and Cromite WebView 138.</p>
+            <h3 class="card__title card__title--lg">Kenzo OS v2.0.1 (ArrowOS 8.1)</h3>
+            <div class="card__meta">Python · Shell · Kernel v2.1 Baked · Redmi Note 3 (kenzo / kate)</div>
+            <p class="card__desc">Final Wi-Fi-only, thermally tuned slim build over ArrowOS 8.1 Oreo. Strips 60 bloat directories physically and bakes Kenzo-OS Kernel v2.1 (SukiSU-Nova, Linux 4.0 OverlayFS, FQ_CODEL, native 8.1 SELinux fix) directly into <code>boot.img</code>.</p>
           </div>
           <div class="visual-strip" aria-label="Verified device telemetry">
             <div>
@@ -367,7 +508,7 @@
               <div class="vstat__lbl">Purged bloat</div>
             </div>
             <div>
-              <div class="vstat__num" data-bind="size">495.1 MB</div>
+              <div class="vstat__num" data-bind="size">495.2 MB</div>
               <div class="vstat__lbl">All-in-one ZIP</div>
             </div>
           </div>
@@ -377,15 +518,12 @@
                 <span>Repo</span>
                 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M7 17L17 7"/><path d="M8 7h9v9"/></svg>
               </a>
-              <a class="text-link" href="https://github.com/FOXLIGO/kenzo-os-arrowos-8.1/releases/latest">
-                <span>Download v2.0</span>
-              </a>
+              <a class="text-link" href="https://github.com/FOXLIGO/kenzo-os-arrowos-8.1/releases/latest">Download v2.0.1</a>
             </div>
             <button type="button" class="inspect-btn" data-inspect="kenzo-os-arrowos-8.1">Inspect specs</button>
           </div>
         </article>
 
-        <!-- 2. DataPulse -->
         <article class="card glass span-5 reveal" id="datapulse" data-repo="DataPulse" data-categories="android">
           <div class="card__top">
             <div class="card__icon" aria-hidden="true">
@@ -418,7 +556,7 @@
           </div>
         </article>
 
-        <!-- 3. Foxy File (Android) -->
+        <!-- Row 3: Foxy File (span-6) + Kenzo-OS Kernel (span-6) -->
         <article class="card glass span-6 reveal" id="foxy-file" data-repo="foxy-file" data-categories="android">
           <div class="card__top">
             <div class="card__icon" aria-hidden="true">
@@ -447,7 +585,6 @@
           </div>
         </article>
 
-        <!-- 4. Kenzo-OS Kernel (msm8956) -->
         <article class="card glass span-6 reveal" id="kenzo-kernel" data-repo="android_kernel_xiaomi_msm8956" data-categories="rom">
           <div class="card__top">
             <div class="card__icon" aria-hidden="true">
@@ -479,7 +616,87 @@
           </div>
         </article>
 
-        <!-- 5. Gallery -->
+        <!-- Row 4: FOXY OS Companion Trio (3 × span-4) -->
+        <article class="card glass span-4 reveal" id="foxy-launcher" data-repo="FOXY-OS-Launcher" data-categories="android">
+          <div class="card__top">
+            <div class="card__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/></svg>
+            </div>
+            <div class="card__badges">
+              <span class="pill pill--amber" data-bind="tag">v1.0.4</span>
+            </div>
+          </div>
+          <div class="card__body">
+            <h3 class="card__title">FOXY OS Launcher</h3>
+            <div class="card__meta">Java · Pure Views · Android 5.1.1</div>
+            <p class="card__desc">Zero-bloat home launcher for Allwinner A33 with live temp/clock pill, 4 category tabs (Games, Books, PC Display, All Apps), and ~10 MB PSS.</p>
+          </div>
+          <div class="size-callout">
+            <span class="size-callout__num" data-bind="size">0.07 MB</span>
+            <span class="size-callout__txt">Pure Java APK</span>
+          </div>
+          <div class="card__foot">
+            <div class="card__links">
+              <a class="text-link" href="https://github.com/FOXLIGO/FOXY-OS-Launcher">Repo</a>
+              <a class="text-link" href="https://github.com/FOXLIGO/FOXY-OS-Launcher/releases/latest">APK</a>
+            </div>
+            <button type="button" class="inspect-btn" data-inspect="FOXY-OS-Launcher">Inspect</button>
+          </div>
+        </article>
+
+        <article class="card glass span-4 reveal" id="a33-thermal" data-repo="A33-Thermal-Control" data-categories="android">
+          <div class="card__top">
+            <div class="card__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M14 14.76V3.5a2.5 2.5 0 0 0-5 0v11.26a4.5 4.5 0 1 0 5 0Z"/></svg>
+            </div>
+            <div class="card__badges">
+              <span class="pill">v1.0.0</span>
+            </div>
+          </div>
+          <div class="card__body">
+            <h3 class="card__title">A33 Thermal Control</h3>
+            <div class="card__meta">Java · Android 5.1.1 · FoxyKernel V5.1</div>
+            <p class="card__desc">Ultra-lightweight native thermal, CPU, GPU, and RAM controller for Allwinner A33 with live telemetry, presets, and slider tuning (~10 MB PSS).</p>
+          </div>
+          <div class="size-callout">
+            <span class="size-callout__num">~10 MB</span>
+            <span class="size-callout__txt">Runtime PSS</span>
+          </div>
+          <div class="card__foot">
+            <div class="card__links">
+              <a class="text-link" href="https://github.com/FOXLIGO/A33-Thermal-Control">Repo</a>
+            </div>
+            <button type="button" class="inspect-btn" data-inspect="A33-Thermal-Control">Inspect</button>
+          </div>
+        </article>
+
+        <article class="card glass span-4 reveal" id="foxy-extras" data-repo="FOXY-OS-Extras" data-categories="android">
+          <div class="card__top">
+            <div class="card__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2L2 7l10 5 10-5-10-5Z"/><path d="m2 17 10 5 10-5"/><path d="m2 12 10 5 10-5"/></svg>
+            </div>
+            <div class="card__badges">
+              <span class="pill">RRO + Stub</span>
+            </div>
+          </div>
+          <div class="card__body">
+            <h3 class="card__title">FOXY OS Extras</h3>
+            <div class="card__meta">Java · RRO Overlay · Allwinner A33</div>
+            <p class="card__desc">Companion SystemUI navbar overlay and 8.4 KB offline Play Billing stub so games launch cleanly on de-Googled FOXY OS without NPE crashes.</p>
+          </div>
+          <div class="size-callout">
+            <span class="size-callout__num">8.4 KB</span>
+            <span class="size-callout__txt">Offline Billing Stub</span>
+          </div>
+          <div class="card__foot">
+            <div class="card__links">
+              <a class="text-link" href="https://github.com/FOXLIGO/FOXY-OS-Extras">Repo</a>
+            </div>
+            <button type="button" class="inspect-btn" data-inspect="FOXY-OS-Extras">Inspect</button>
+          </div>
+        </article>
+
+        <!-- Row 5: Gallery / SnapTile / Image Studio (3 × span-4) -->
         <article class="card glass span-4 reveal" id="gallery" data-repo="Gallery" data-categories="android">
           <div class="card__top">
             <div class="card__icon" aria-hidden="true">
@@ -507,7 +724,6 @@
           </div>
         </article>
 
-        <!-- 6. SnapTile -->
         <article class="card glass span-4 reveal" id="snaptile" data-repo="SnapTile" data-categories="android">
           <div class="card__top">
             <div class="card__icon" aria-hidden="true">
@@ -535,7 +751,6 @@
           </div>
         </article>
 
-        <!-- 7. Image Studio -->
         <article class="card glass span-4 reveal" id="image-studio" data-repo="image-studio" data-categories="web">
           <div class="card__top">
             <div class="card__icon" aria-hidden="true">
@@ -563,7 +778,7 @@
           </div>
         </article>
 
-        <!-- 8. SlimVideo -->
+        <!-- Row 6: SlimVideo (span-12) -->
         <article class="card glass span-12 reveal" id="slimvideo" data-repo="slimvideo" data-categories="android web">
           <div class="card__top">
             <div class="card__icon" aria-hidden="true">
@@ -599,7 +814,7 @@
           </div>
         </article>
 
-        <!-- 9. ScreenRecorder- (Compact Utility Row) -->
+        <!-- Row 7: ScreenRecorder- (Compact Utility Row) -->
         <article class="card card--row glass span-12 reveal" id="screenrecorder" data-repo="ScreenRecorder-" data-categories="android">
           <div class="card__row-left">
             <div class="card__icon" aria-hidden="true">
@@ -639,12 +854,12 @@
         <div class="pillar glass reveal">
           <span class="pillar__num">02</span>
           <h3 class="pillar__title">Small footprint first</h3>
-          <p class="pillar__text">R8 minification, zero unnecessary background services, and physical image pruning keep APKs down to hundreds of kilobytes and idle phones cool.</p>
+          <p class="pillar__text">Pure Java/Kotlin views, R8 minification, zero idle background services, and physical image pruning keep APKs down to tens or hundreds of kilobytes.</p>
         </div>
         <div class="pillar glass reveal">
           <span class="pillar__num">03</span>
           <h3 class="pillar__title">Reproducible &amp; verifiable</h3>
-          <p class="pillar__text">Public CI builds, GitHub Secrets signing, SHA-256 checksums, GPLv2 kernel source, and honest changelogs so releases stay inspectable and updatable.</p>
+          <p class="pillar__text">Public CI builds, GitHub Secrets signing, SHA-256 checksums, CRC-gated GPLv2 kernel sources, and honest changelogs so releases stay inspectable.</p>
         </div>
       </div>
     </section>
@@ -662,13 +877,13 @@
         <div>
           <h3 class="stack-group__label">Android &amp; Systems</h3>
           <ul class="stack-list">
-            <li>Kotlin <span>Apps</span></li>
-            <li>C / Linux 3.10 <span>Kernel</span></li>
+            <li>Kotlin / Java <span>Apps &amp; Launchers</span></li>
+            <li>C / Linux 3.4 &amp; 3.10 <span>Kernels</span></li>
             <li>Android SDK <span>API 14–35</span></li>
-            <li>Material 3 <span>UI</span></li>
+            <li>Material 3 / Pure Views <span>UI</span></li>
             <li>MediaCodec / Media3 <span>Hardware enc</span></li>
             <li>SukiSU / OverlayFS <span>Root / Modules</span></li>
-            <li>ArrowOS 8.1 <span>Custom ROM</span></li>
+            <li>FOXY OS / ArrowOS <span>Custom ROMs</span></li>
           </ul>
         </div>
 
@@ -689,8 +904,8 @@
           <ul class="stack-list">
             <li>Python <span>ROM scripts</span></li>
             <li>Shell / Bash <span>Kernel builds</span></li>
-            <li>Gradle &amp; R8 <span>Shrinking</span></li>
-            <li>AnyKernel3 <span>Flashable ZIP</span></li>
+            <li>Gradle &amp; R8 / d8 <span>Shrinking</span></li>
+            <li>AnyKernel3 / PhoenixSuit <span>Flashing</span></li>
             <li>GitHub Actions <span>CI / Secrets</span></li>
           </ul>
         </div>
@@ -776,6 +991,6 @@
   <!-- Toast -->
   <div class="toast" id="toast" role="status" aria-live="polite"></div>
 
-  <script src="app.js?v=20261222b" defer></script>
+  <script src="app.js?v=20261225" defer></script>
 </body>
 </html>
