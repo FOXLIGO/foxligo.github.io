@@ -2,72 +2,111 @@
   "use strict";
 
   const OWNER = "FOXLIGO";
-  const CACHE_KEY = "foxligo_gh_cache_v3";
+  const CACHE_KEY = "foxligo_gh_cache_v4";
   const CACHE_TTL_MS = 15 * 60 * 1000;
 
   const PROJECTS = {
     "AL-AX3-751S_V1.5-A33-CustomOS": {
-      title: "FOXY OS v1.0.1 (Allwinner A33)",
-      kicker: "Custom Android 5.1.1 OS · Tablet",
-      tag: "v1.0.1",
-      size: "233.1 MB",
-      released: "2026-12-24",
+      title: "FOXY OS v1.6 BEAST (Allwinner A33)",
+      kicker: "Custom Android 5.1.1 OS · Golden Master",
+      tag: "v1.6-beast-final",
+      size: "475.4 MB",
+      released: "2026-12-27",
       language: "Python / Shell",
       repoUrl: "https://github.com/FOXLIGO/AL-AX3-751S_V1.5-A33-CustomOS",
       releaseUrl: "https://github.com/FOXLIGO/AL-AX3-751S_V1.5-A33-CustomOS/releases/latest",
-      releaseLabel: "Download v1.0.1",
+      releaseLabel: "Download v1.6 BEAST",
+      checksum: "00c500c12dee34630f9a66de27277b296fa56a18c5da6628c94cd2a3755c6083",
       summary:
-        "Ultra-lean, fast-booting, offline-first Android 5.1.1 Custom OS paired with custom FoxyKernel V5.1 (Linux 3.4.39) for the 7-inch Allwinner A33 tablet (AL-AX3-751S_V1.5, 512 MB DDR3L, 8 GB Raw NAND).",
+        "Golden Master PhoenixSuit image for Allwinner A33 tablet (AL-AX3-751S_V1.5, Android 5.1.1) shipping FoxyKernel V16 BEAST, ThermalControl v1.4.0, and Native A33 TWRP.",
       features: [
-        "Eliminates the stock 20–25 min /cache/swapfile first-boot stall down to ~30s boot.",
-        "Ships FoxyKernel V5.1: 1344 MHz CPU, 408 MHz GPU, locked 456 MHz RAM, 256 MB ZRAM, and 900 mA AXP223 charging.",
-        "5.5 GB /data partition (5.3 GB free), clean [Back] [Home] [Recents] navbar, and 2026 FOXY Tab A33 branding.",
-        "Built-in FOXY Launcher v1.0.4, Thermal Control v1.0.0, FoxyBillingStub (8.4 KB), and smart first-boot defaults.",
-        "Includes real device screenshots and PhoenixSuit V1.19 flashing guide."
+        "Triple-Crown FoxyKernel V16 BEAST: CPU 1440/1536 MHz, Mali-400 GPU 504 MHz @ 1260 mV, DDR3 552 MHz.",
+        "900 mA AXP223 charging + true hardware SRAM deep sleep (sun8iw5p1 pm/standby/).",
+        "Bundles ThermalControl v1.4.0 (4 one-tap profiles), FOXY Launcher, FoxyBillingStub, and Native A33 TWRP.",
+        "Verified IMAGEWTY image (e2fsck rc=0) with published SHA-256 checksums."
       ],
-      stack: ["Android 5.1.1", "Allwinner A33", "FoxyKernel V5.1", "Python", "PhoenixSuit", "ZRAM"]
+      stack: ["Android 5.1.1", "Allwinner A33", "FoxyKernel V16", "Native TWRP", "PhoenixSuit", "ZRAM"]
     },
     "AL-AX3-751S_V1.5-kernel-3.4.39": {
-      title: "FoxyKernel V5.1 (Linux 3.4.39)",
-      kicker: "Linux 3.4.39 · Reproducible Build Kit",
-      tag: "v5.1-foxy-kernel",
-      size: "13.49 MB",
-      released: "2026-12-24",
+      title: "FoxyKernel V16 BEAST (Linux 3.4.39)",
+      kicker: "Linux 3.4.39 · Triple-Crown OC + Deep Sleep",
+      tag: "v16-beast-foxy-kernel",
+      size: "13.08 MB",
+      released: "2026-12-27",
       language: "Shell / C",
       repoUrl: "https://github.com/FOXLIGO/AL-AX3-751S_V1.5-kernel-3.4.39",
       releaseUrl: "https://github.com/FOXLIGO/AL-AX3-751S_V1.5-kernel-3.4.39/releases/latest",
       releaseLabel: "Download boot.fex",
       summary:
-        "A-to-Z reproducible, ABI-compatible custom Linux 3.4.39 kernel build kit (FoxyKernel@FOXY-OS) for Allwinner A33 (AL-AX3-751S_V1.5) passing a strict 6,065-symbol CRC gate against all 7 core stock .ko modules.",
+        "Final FoxyKernel V16 BEAST (Linux 3.4.39, foxy@foxligo) build kit for Allwinner A33 combining safe overclocking, ABI-safe debloat, and full SRAM deep sleep.",
       features: [
-        "Compiled with official Android 5.1.1 arm-eabi-4.8 (-O2 -march=armv7-a -mtune=cortex-a7); Image is 493,680 B smaller than V3.",
-        "Writable 88°C / 96°C thermal trip points with 110°C critical trip permanently read-only (0444).",
-        "Kernel-level SELinux Permissive patch with zero CRC impact + [noop] I/O scheduler & read_ahead_kb=256.",
-        "Includes patches, ABI-safe config, ramdisk boot script (a33_roomage.sh), and verification reports."
+        "1440 MHz safe boot CPU (1536 MHz unlocked), Mali-400 MP2 504 MHz @ 1260 mV, DDR3 552 MHz.",
+        "85 / 90 / 95 / 105°C thermal trip points with writable tuning.",
+        "Full A33 SRAM deep sleep (pm/standby/) + CONFIG_SCENELOCK=y.",
+        "Includes config, patch, sun8iw5p1_pm_deep_sleep.tar.gz, and SHA-256 verification files."
       ],
-      stack: ["Linux 3.4.39", "Allwinner A33", "ARMv7", "GCC 4.8", "Shell", "Patches"]
+      stack: ["Linux 3.4.39", "Allwinner A33", "ARMv7", "GCC 4.8", "SRAM Sleep", "Patches"]
     },
     "kenzo-os-arrowos-8.1": {
-      title: "Kenzo OS v2.0.1 (ArrowOS 8.1)",
-      kicker: "Custom ROM & Baked Kernel v2.1",
-      tag: "v2.0.1",
-      size: "495.2 MB",
-      released: "2026-12-22",
+      title: "Kenzo OS v2.0.2 (ArrowOS 8.1)",
+      kicker: "Custom ROM & Baked Kernel v2.2",
+      tag: "v2.0.2",
+      size: "495.5 MB",
+      released: "2026-12-29",
       language: "Python / Shell",
       repoUrl: "https://github.com/FOXLIGO/kenzo-os-arrowos-8.1",
       releaseUrl: "https://github.com/FOXLIGO/kenzo-os-arrowos-8.1/releases/latest",
-      releaseLabel: "Download v2.0.1",
-      checksum: "CE80DBBB52E170CE733438773EB99E18A68AEA2CE9FF7EF6D1DAB27769D6F8D3",
+      releaseLabel: "Download v2.0.2",
+      checksum: "A72D062ACAE1B67844761D10114DB8E9D0FAB993571053D8C05977709ECEFFCC",
       summary:
-        "Final polished Wi-Fi-only, thermally tuned Android 8.1.0 Oreo custom ROM for Xiaomi Redmi Note 3 (kenzo / kate), baking Kenzo-OS Kernel v2.1 directly into boot.img.",
+        "Final Wi-Fi-only, thermally tuned Android 8.1.0 Oreo custom ROM for Xiaomi Redmi Note 3 (kenzo / kate), baking clean non-dirty Kenzo-OS Kernel v2.2, One UI 9 HD offline charger, and service.d runtime tuning scripts.",
       features: [
-        "Physically strips 60 bloat directories (50 inside system.new.dat.br + 10 OpenGApps setup items).",
-        "Bakes in Kernel v2.1: SukiSU-Nova v3.0.0 + backported Linux v4.0 OverlayFS + FQ_CODEL + native 8.1 rules.c SELinux fix.",
-        "Includes Cromite SystemWebView 138.0.7204.169, custom Kenzo OS splash logo, and 142 KB Cuts boot animation.",
-        "Verified 25.62s–29.00s boot time, 26.2°C–32.0°C idle/charging thermals, and 1,009–1,268 MB free RAM + LZ4 ZRAM.",
-        "Magisk-safe Kernel v1.1 (no SukiSU) also available alongside full GPLv2 source repo."
+        "Clean Kernel v2.2 (3.10.108-Kenzo-OS-g14f6c572): offline charging fix, sound_control NULL guards, and screen-off panic fix.",
+        "One UI 9 HD offline charger animation baked directly into boot.img (10 dynamic-color battery tiers).",
+        "Runtime tuning in /data/adb/service.d/: interactive 400 MHz idle, LZ4 ZRAM (swappiness=70), westwood TCP, Boeffla, KCAL.",
+        "Physically strips 60 bloat directories and ships Cromite SystemWebView 138."
       ],
-      stack: ["ArrowOS 8.1", "Linux 3.10.108", "SukiSU-Nova", "OverlayFS", "FQ_CODEL", "Cromite 138"]
+      stack: ["ArrowOS 8.1", "Linux 3.10.108", "Kernel v2.2", "SukiSU-Nova", "One UI 9 Charger", "Cromite 138"]
+    },
+    "FoxyLinux-OS": {
+      title: "FoxyLinux OS (Desk Monitor)",
+      kicker: "Zero-Android Embedded Linux · fb0",
+      tag: "v0.2-phase2",
+      size: "12.94 MB",
+      released: "2026-12-27",
+      language: "C / Shell",
+      repoUrl: "https://github.com/FOXLIGO/FoxyLinux-OS",
+      releaseUrl: "https://github.com/FOXLIGO/FoxyLinux-OS/releases/latest",
+      releaseLabel: "Download Phase 2 fex",
+      summary:
+        "Ultra-lightweight, zero-Android custom Linux framebuffer OS (1024×600, OLED-dark) for Allwinner A33 tablets — turning a cracked-touch tablet into a live USB PC desk display.",
+      features: [
+        "Boots in ~2–3 seconds from a read-only initramfs on FoxyKernel 3.4.39.",
+        "Uses only ~67 MB total RAM (440 MB free of 508 MB); foxy_gui takes ~8 MB.",
+        "Double-buffered static ARM C fb0 dashboard with zero tearing and ghost-touch-safe gslX680 toggle.",
+        "6 modes (Dashboard, Focus Clock, Pro Stats, Tablet Diag, Pomodoro, Sticky Note) and 4 accent themes."
+      ],
+      stack: ["C", "Linux fb0", "initramfs", "BusyBox", "Allwinner A33", "USB ADB"]
+    },
+    "FoxyLinux-PC-Helper": {
+      title: "FoxyLinux PC Helper",
+      kicker: "Windows Companion · Live Telemetry",
+      tag: "v1.2.0",
+      size: "11.02 MB",
+      released: "2026-12-28",
+      language: "Python / Windows EXE",
+      repoUrl: "https://github.com/FOXLIGO/FoxyLinux-PC-Helper",
+      releaseUrl: "https://github.com/FOXLIGO/FoxyLinux-PC-Helper/releases/latest",
+      releaseLabel: "Download Windows EXE",
+      summary:
+        "Ultra-lightweight Windows desktop companion & live USB stats feeder for FoxyLinux OS — powered by a single persistent PowerShell telemetry worker keeping CPU usage below 1%.",
+      features: [
+        "Live USB stats: CPU%, RAM%, GPU 3D%, Disk%, Net speed, Top App, and Brave/YouTube/Spotify/VLC media title.",
+        "6 live-switchable UI designs (Glassmorphism, Bento Grid, Media Studio, Arctic Ice, Nothing Minimal, macOS Widgets).",
+        "17 built-in wallpapers, custom picker, brightness slider, night auto-dim, warm eye-care tint, and 180° flip.",
+        "Windows shutdown hook (WM_QUERYENDSESSION) turns LCD truly OFF for offline charging."
+      ],
+      stack: ["Python", "tkinter", "PowerShell", "UPX EXE", "GitHub Actions", "Windows"]
     },
     DataPulse: {
       title: "DataPulse",
@@ -154,22 +193,24 @@
     },
     "A33-Thermal-Control": {
       title: "A33 Thermal Control",
-      kicker: "Android 5.1.1 · Hardware Tuning",
-      tag: "v1.0.0",
-      size: "~10 MB PSS",
-      released: "2026-12-24",
+      kicker: "Android 5.1.1 · FoxyKernel V16 BEAST",
+      tag: "v1.4.0",
+      size: "0.08 MB",
+      released: "2026-12-27",
       language: "Java",
       repoUrl: "https://github.com/FOXLIGO/A33-Thermal-Control",
-      releaseUrl: null,
-      releaseLabel: null,
+      releaseUrl: "https://github.com/FOXLIGO/A33-Thermal-Control/releases/latest",
+      releaseLabel: "Download APK",
+      checksum: "9E2AAAF51C86BB9BCA41285F4B9734493DCC3CDAD8D688D38A04C8C8879959F4",
       summary:
-        "Ultra-lightweight native Android 5.1.1 thermal, CPU, GPU, and RAM controller built specifically for the Allwinner A33 tablet running FoxyKernel V5.1.",
+        "Ultra-lightweight 78.5 KB native Android 5.1.1 thermal, CPU, GPU, and RAM controller built specifically for Allwinner A33 running FoxyKernel V16 BEAST.",
       features: [
-        "Displays live V5.1 CPU, GPU, RAM, and thermal telemetry.",
-        "Provides preset profiles and slider controls for thermal trip points and clocks.",
+        "4 one-tap profiles in a clean 2×2 grid: Reading/Cool, Balanced, Max Gaming, and Extreme 1.5G.",
+        "CPU max raised to 1536 MHz, GPU up to 504 MHz @ 1260 mV with safe voltage/frequency sequencing, RAM 552 MHz.",
+        "Trip1 strictly capped at 94°C; BootReceiver applies saved profile after 30s only if explicitly saved.",
         "Integrates directly with FOXY OS Launcher's live temperature pill."
       ],
-      stack: ["Java", "Android 5.1.1", "Allwinner A33", "FoxyKernel V5.1", "Thermal"]
+      stack: ["Java", "Android 5.1.1", "Allwinner A33", "FoxyKernel V16", "Thermal"]
     },
     "FOXY-OS-Extras": {
       title: "FOXY OS Extras",
@@ -584,7 +625,7 @@
           if (tagEl) tagEl.textContent = rel.tag_name;
         }
         const preferred = rel.assets
-          ?.filter((a) => /\.(apk|zip|fex|exe)$/i.test(a.name))
+          ?.filter((a) => /\.(apk|zip|img|fex|exe)$/i.test(a.name))
           .sort((a, b) => (b.size || 0) - (a.size || 0))[0] || rel.assets?.[0];
         const sizeLabel = preferred ? formatBytesMB(preferred.size) : null;
         if (sizeLabel) {
@@ -596,11 +637,8 @@
           if (r.name === "FOXY-OS-Launcher") {
             const el = document.getElementById("statLauncherSize");
             if (el) el.textContent = sizeLabel;
-          } else if (r.name === "SnapTile") {
-            const el = document.getElementById("statSnapSize");
-            if (el) el.textContent = sizeLabel;
-          } else if (r.name === "Gallery") {
-            const el = document.getElementById("statGallerySize");
+          } else if (r.name === "A33-Thermal-Control") {
+            const el = document.getElementById("statThermalSize");
             if (el) el.textContent = sizeLabel;
           }
         }
